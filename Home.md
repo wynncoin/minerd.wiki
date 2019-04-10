@@ -1,6 +1,6 @@
 Welcome to the minerd wiki!
 
-* Q:  what is compile env ?
+* Q1:  what is compile env ?
 * A:  ubuntu 18 , libjansson , libcurl , gcc 
 
 
@@ -9,5 +9,5 @@ Welcome to the minerd wiki!
 
 
 
-* Q:  who to find bsd/sys/endian.h 
+* Q2:  who to find bsd/sys/endian.h 
 * A:  apt install libbsd-dev
